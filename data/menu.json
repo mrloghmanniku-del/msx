@@ -1,1 +1,35 @@
-data/menu.json
+
+{
+  "headline": "منوی فارسی رسانه",
+  "menu": [
+    {
+      "label": "فیلم ایرانی",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "مووی جوان", "action": "link:https://mjwebos.com"},
+          {"title": "گپ فیلم", "action": "link:https://gapfilm.ir"}
+        ]
+      }
+    },
+    {
+      "label": "پخش زنده",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "تلوبیون", "action": "link:https://telewebion.com"},
+          {"title": "آپارات اسپورت", "action": "link:https://www.aparat.com/sport"}
+        ]
+      }
+    },
+    {
+      "label": "ورزش",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "ورزش سه", "action": "link:https://www.varzesh3.com"}
+        ]
+      }
+    }
+  ]
+}
